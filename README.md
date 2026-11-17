@@ -95,7 +95,7 @@ Much of my work is confidential and private for organizations, so I can't show i
 | Role | Company | When | Location |
 |---|---|---|---|
 | AI Engineering Manager | [WebDevs](https://webdevs.net) | Sep 2026 – Present | San Pedro, CA |
-| AI/ML Engineer · AI Automation Architect | [Aibacus](https://aibac.us) | Jul 2025 – Present | Redondo Beach, CA |
+| AI/ML Engineer · AI Automation Architect | [Aibacus](https://aibac.us) | Jul 2025 – Present | Hybrid/Remote |
 | Software Engineering Manager | NetDevs | Oct 2024 – Jun 2025 | Rancho Palos Verdes, CA |
 | Full Stack Software Manager | HomeBuilder.app Construction Websites | Aug 2023 – Sep 2024 | Rancho Palos Verdes, CA |
 | Head of IT | Maria's Place | Jan 2021 – Dec 2023 | Torrance, CA |
