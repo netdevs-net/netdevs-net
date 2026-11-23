@@ -44,7 +44,7 @@ _Beyond prompts. Beyond prototypes. Into production. AI that survives contact wi
 | Business automation | Next.js | Bash / Shell | AWS / Google Cloud | AI vulnerabilities |
 | Custom AI agents | React | Go | Cloudflare | Container security |
 | LLM integration | Svelte | Node.js / Deno | Kubernetes / Docker | Incident response |
-| RAG integration | Tailwind | PostgreSQL / TimescaleDB | nginx | Penetration testing |
+| RAG integration | Tailwind | PostgreSQL / TimescaleDB | nginx | Compliance frameworks |
 | Workflow automation | TypeScript | Python | Datadog / Grafana | Threat modeling |
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
@@ -58,7 +58,7 @@ A prompt is a starting point, not the product. [WebDevs](https://webdevs.net) is
 
 [Aibacus](https://aibac.us) is the deeper end: a multi-tenant algorithmic trading platform I architect and run myself. Market data streams in over Kafka, lands in TimescaleDB hypertables, and becomes point-in-time features for several strategy legs running in parallel — rules-based signals through gradient-boosted models with a regime-timing overlay, each isolated behind a shared fail-closed kill switch. Nothing reaches a real order until it survives walk-forward validation, a deflated Sharpe test and a paper-trading shadow period, and nothing trades blind: latency, fills, PnL and model drift are all on a dashboard.
 
-Security runs through both. I specialize in bridging development and security — getting secure practice in early without slowing the build: OWASP Top 10, SANS 25 and ASVS; SAST, DAST and SCA in the pipeline; cloud and IAM across AWS, GCP, Azure, Okta and Entra; and runtime monitoring once it ships. None of that is theoretical. Top 1% worldwide and the #1 national score on the ThriveDX cybersecurity assessment across 10,000+ students, #1 Blue Team at the SWIFT Cal Poly Pomona Red vs Blue, and 1st response in the Zero Networks microsegmentation challenge against forty security professionals.
+Security runs through both. I specialize in bridging development and security — getting secure practice in early without slowing the build: OWASP Top 10, SANS 25 and ASVS; SAST, DAST and SCA in the pipeline; cloud and IAM across AWS, GCP, Azure, Okta and Entra; and runtime monitoring once it ships. The compliance side is familiar ground: ISO/IEC 27001 and 42001, the NIST 800 series and the Cybersecurity Framework, NIST IR 8011, CMMC, SOC 2, PCI-DSS and the CIS Benchmarks. None of that is theoretical. Top 1% worldwide and the #1 national score on the ThriveDX cybersecurity assessment across 10,000+ students, #1 Blue Team at the SWIFT Cal Poly Pomona Red vs Blue, and 1st response in the Zero Networks microsegmentation challenge against forty security professionals.
 
 Second place at AWS DeepRacer, AWS Summit Los Angeles 2024 — wrote the reward function in about 45 minutes, placed two days later against sixty-plus competitors.
 
@@ -166,7 +166,7 @@ Four lanes. Any one of them is a good reason to say hello.
 | 🧠 | **AI engineering & architecture** | Custom agents, RAG, LLM integration — and the platform that keeps them running |
 | 🏗️ | **Senior full-stack** | Front to back, owning the whole system rather than a slice of it |
 | ⚙️ | **Infrastructure & SRE** | Kubernetes, Docker, authentication, provenance — and being the one who gets paged |
-| 🔐 | **Security** | Consulting, security research, reverse engineering, penetration testing, WordPress security |
+| 🔐 | **Security** | Consulting, security research, red-team trained and blue-team winner, compliance readiness (ISO 27001, NIST, CMMC, SOC 2), WordPress security |
 
 Remote or hybrid. Not sure which lane fits? Reach out anyway — I'd rather hear the problem than the job title.
 
