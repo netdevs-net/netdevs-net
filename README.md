@@ -165,7 +165,7 @@ Four lanes. Any one of them is a good reason to say hello.
 |---|---|---|
 | 🧠 | **AI engineering & architecture** | Custom agents, RAG, LLM integration — and the platform that keeps them running |
 | 🏗️ | **Senior full-stack** | Front to back, owning the whole system rather than a slice of it |
-| ⚙️ | **Infrastructure & SRE** | Kubernetes, Docker, authentication, provenance — and being the one who gets paged |
+| ⚙️ | **Infrastructure & SRE** | Kubernetes (CKAD), Docker, CI/CD, observability and incident response — authentication, provenance, and being the one who gets paged |
 | 🔐 | **Security** | Consulting, security research, red-team trained and blue-team winner, compliance readiness (ISO 27001, NIST, CMMC, SOC 2), WordPress security |
 
 Remote or hybrid. Not sure which lane fits? Reach out anyway — I'd rather hear the problem than the job title.
