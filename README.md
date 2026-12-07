@@ -52,11 +52,11 @@ _Beyond prompts. Beyond prototypes. Into production. AI that survives contact wi
 <details>
 <summary><h2 style="display:inline">📖 About</h2></summary>
 
-I was eight years old when the school librarian pulled me out of third grade for a day and a half to help wire the computer lab. It ran Novell NetWare on DOS. The next year Channel 4 came to film kids learning to program, and I was the one pushing a Logo turtle around a screen with math. Two years after that the DOS machines were gone, replaced by Macs on AppleTalk, and we learned HyperCard.
+I was eight years old when the school librarian pulled me out of third grade for a day and a half to help wire the computer lab. It ran Novell NetWare on DOS. The next year Channel 4 came to film kids learning to program, and I was the one pushing a Logo turtle around a screen with math animation. Two years after that the DOS machines were gone, replaced by Macs on AppleTalk, and we learned HyperCard.
 
-Wire it, program it, build something other people can use. That is still roughly the job.
+Plan it, wire it, program it, build something people can use. This is still the job.
 
-Today that means [**WebDevs**](https://webdevs.net) — systems that have to stay up, front to back, and I'm the one who gets paged — and [**Aibacus**](https://aibac.us), an AI and software studio whose first product is CAIT, trading infrastructure where models propose and controls decide.
+Today that means [**WebDevs**](https://webdevs.net) — websites, apps and AI that take the busywork off a business — and [**Aibacus**](https://aibac.us), a software team whose first product is CAIT, institutional trading infrastructure where models propose and controls decide.
 
 </details>
 
