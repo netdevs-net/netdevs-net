@@ -52,17 +52,11 @@ _Beyond prompts. Beyond prototypes. Into production. AI that survives contact wi
 <details>
 <summary><h2 style="display:inline">📖 About</h2></summary>
 
-**AI Engineering Manager at [WebDevs](https://webdevs.net) · AI/ML Engineer & AI Automation Architect at [Aibacus](https://aibac.us)**
+I was eight years old when the school librarian pulled me out of third grade for a day and a half to help wire the computer lab. It ran Novell NetWare on DOS. The next year Channel 4 came to film kids learning to program, and I was the one pushing a Logo turtle around a screen with math. Two years after that the DOS machines were gone, replaced by Macs on AppleTalk, and we learned HyperCard.
 
-A prompt is a starting point, not the product. [WebDevs](https://webdevs.net) is an AI software studio: custom agents for document and invoice processing, support triage, research and multi-step workflow automation — with guardrails, cost controls and human review where accuracy matters — plus the native apps and cloud platforms those features actually live in. Understand the real problem, then build the system that solves it end to end.
+Wire it, program it, build something other people can use. That is still roughly the job.
 
-[Aibacus](https://aibac.us) is the deeper end: a multi-tenant algorithmic trading platform I architect and run myself. Market data streams in over Kafka, lands in TimescaleDB hypertables, and becomes point-in-time features for several strategy legs running in parallel — rules-based signals through gradient-boosted models with a regime-timing overlay, each isolated behind a shared fail-closed kill switch. Nothing reaches a real order until it survives walk-forward validation, a deflated Sharpe test and a paper-trading shadow period, and nothing trades blind: latency, fills, PnL and model drift are all on a dashboard.
-
-Security runs through both. I specialize in bridging development and security — getting secure practice in early without slowing the build: OWASP Top 10, SANS 25 and ASVS; SAST, DAST and SCA in the pipeline; cloud and IAM across AWS, GCP, Azure, Okta and Entra; and runtime monitoring once it ships. The compliance side is familiar ground: ISO/IEC 27001 and 42001, the NIST 800 series and the Cybersecurity Framework, NIST IR 8011, CMMC, SOC 2, PCI-DSS and the CIS Benchmarks. None of that is theoretical. Top 1% worldwide and the #1 national score on the ThriveDX cybersecurity assessment across 10,000+ students, #1 Blue Team at the SWIFT Cal Poly Pomona Red vs Blue, and 1st response in the Zero Networks microsegmentation challenge against forty security professionals.
-
-Second place at AWS DeepRacer, AWS Summit Los Angeles 2024 — wrote the reward function in about 45 minutes, placed two days later against sixty-plus competitors.
-
-I've been building software since 1999, and the thing I've learned is that most AI work stalls out between the notebook and production — that gap is where the real engineering lives: the platform underneath, the monitoring, being the person who gets paged when it breaks. I like owning that whole arc, start to finish, not just the clever part in the middle.
+Today that means [**WebDevs**](https://webdevs.net) — systems that have to stay up, front to back, and I'm the one who gets paged — and [**Aibacus**](https://aibac.us), an AI and software studio whose first product is CAIT, trading infrastructure where models propose and controls decide.
 
 </details>
 
