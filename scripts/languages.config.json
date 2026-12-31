@@ -1,0 +1,23 @@
+{
+  "owners": [
+    { "login": "netdevs-net",  "kind": "user" },
+    { "login": "webdevs-net",  "kind": "organization" },
+    { "login": "aibacus",      "kind": "organization" },
+    { "login": "afterword-ai", "kind": "organization" }
+  ],
+
+  "//": "Repos whose bytes are not code I wrote. Two kinds, kept apart so the reason stays legible.",
+
+  "excludeWordPressSites": true,
+
+  "excludeRepos": [
+    "netdevs-net/bWAPP",
+    "netdevs-net/OCP-OSF-Aptio_Community_Edition",
+    "netdevs-net/pipelite"
+  ],
+
+  "hideLanguages": ["HTML", "CSS", "SCSS", "Less", "Smarty"],
+
+  "minPercent": 1.0,
+  "maxLanguages": 8
+}

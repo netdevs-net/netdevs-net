@@ -1,0 +1,56 @@
+<svg width="300" height="167" viewBox="0 0 300 167" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Languages I build in</title>
+  <desc id="desc">Python 47.5%, TypeScript 10.3%, JavaScript 10.1%, Go 8.5%, Rust 6.6%, Shell 5.9%, Swift 5.6%, Svelte 2.7%</desc>
+  <rect x="0.5" y="0.5" rx="10" width="299" height="166" fill="#0d1117" stroke="#BB9A38"/>
+  <text x="25" y="33" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="18" font-weight="600" fill="#BB9A38">Languages I build in</text>
+  <text x="25" y="46" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="9"  font-weight="400" fill="#6e7681">all four accounts, client sites excluded</text>
+  <defs>
+    <clipPath id="bar">
+      <rect x="25" y="55" width="250" height="9" rx="4.5"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#bar)">
+      <rect x="25.00" y="55" width="118.82" height="9" fill="#3572A5"/>
+      <rect x="143.82" y="55" width="25.72" height="9" fill="#3178c6"/>
+      <rect x="169.54" y="55" width="25.25" height="9" fill="#f1e05a"/>
+      <rect x="194.79" y="55" width="21.21" height="9" fill="#00ADD8"/>
+      <rect x="216.00" y="55" width="16.48" height="9" fill="#dea584"/>
+      <rect x="232.48" y="55" width="14.66" height="9" fill="#89e051"/>
+      <rect x="247.14" y="55" width="14.02" height="9" fill="#F05138"/>
+      <rect x="261.15" y="55" width="13.85" height="9" fill="#ff3e00"/>
+  </g>
+  <g>
+    <g transform="translate(25.00, 87)">
+      <circle cx="5" cy="-4" r="5" fill="#3572A5"/>
+      <text x="16" y="0" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" font-weight="400" fill="#c9d1d9">Python 47.5%</text>
+    </g>
+    <g transform="translate(150.00, 87)">
+      <circle cx="5" cy="-4" r="5" fill="#3178c6"/>
+      <text x="16" y="0" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" font-weight="400" fill="#c9d1d9">TypeScript 10.3%</text>
+    </g>
+    <g transform="translate(25.00, 107)">
+      <circle cx="5" cy="-4" r="5" fill="#f1e05a"/>
+      <text x="16" y="0" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" font-weight="400" fill="#c9d1d9">JavaScript 10.1%</text>
+    </g>
+    <g transform="translate(150.00, 107)">
+      <circle cx="5" cy="-4" r="5" fill="#00ADD8"/>
+      <text x="16" y="0" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" font-weight="400" fill="#c9d1d9">Go 8.5%</text>
+    </g>
+    <g transform="translate(25.00, 127)">
+      <circle cx="5" cy="-4" r="5" fill="#dea584"/>
+      <text x="16" y="0" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" font-weight="400" fill="#c9d1d9">Rust 6.6%</text>
+    </g>
+    <g transform="translate(150.00, 127)">
+      <circle cx="5" cy="-4" r="5" fill="#89e051"/>
+      <text x="16" y="0" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" font-weight="400" fill="#c9d1d9">Shell 5.9%</text>
+    </g>
+    <g transform="translate(25.00, 147)">
+      <circle cx="5" cy="-4" r="5" fill="#F05138"/>
+      <text x="16" y="0" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" font-weight="400" fill="#c9d1d9">Swift 5.6%</text>
+    </g>
+    <g transform="translate(150.00, 147)">
+      <circle cx="5" cy="-4" r="5" fill="#ff3e00"/>
+      <text x="16" y="0" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" font-weight="400" fill="#c9d1d9">Svelte 2.7%</text>
+    </g>
+  </g>
+</svg>

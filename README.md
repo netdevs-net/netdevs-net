@@ -30,7 +30,7 @@ A developer's brain, a hacker's mindset, a builder's heart.
 <p align="center">
 <img src="https://stats.netdevs.net/streak/?user=netdevs-net&v=2&theme=react&background=0D1117&border=BB9A38&ring=0B9ED9&fire=BB9A38" width="465" />
 &nbsp;&nbsp;
-<img src="https://stats.netdevs.net/api/top-langs/?username=netdevs-net&layout=compact&exclude_repo=MariasPlace-4.5,corebrewery,happyhusband,ulflive,cielocare,lavendaire,10thmountainlimo-live,momsbestfriend,artofskin,OceanHealing,ValleywideBuilders,wpsuperheroes,mariasplace&theme=react&bg_color=0d1117&title_color=BB9A38&icon_color=0B9ED9&border_color=BB9A38&border_radius=10" width="333" />
+<img src="./assets/languages.svg" alt="Languages I build in: Python, TypeScript, JavaScript, Go, Rust, Shell, Swift, Svelte" width="333" />
 </p>
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
